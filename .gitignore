@@ -1,0 +1,12 @@
+# Credentials — never commit
+.env
+
+# Output files
+output/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
